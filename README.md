@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi all, I'm RossKathryn672
 
-<!--
-**RossKathryn672/RossKathryn672** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Backend engineer.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a backend engineer. Lifelong learner. Based in Melbourne, Australia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly CSS, Python and web performance.
+
+**What do you do outside of code?**
+Loves gaming. Collecting hobbies faster than time.
+
+**What are you working on right now?**
+Building a Rust rewrite of something; Exploring Linux; Learning Swift and C#.
+
+**What do you work with?**
+Python, Go & Rust, Go, SQL, TypeScript, React & Node.js, Ruby, JavaScript, OCaml.
+
+_Cheers!_
